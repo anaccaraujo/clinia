@@ -3,7 +3,7 @@
 MVP do Projeto Prático Final da disciplina de Marketing Digital
 (UNI-CET, Engenharia da Computação com IA, turma EC2026.2, Prof. Me. Juaceli Soares da Costa Junior).
 
-- **Site publicado:** `[colar aqui o link do site]`
+- **Site publicado:** `(https://anaccaraujo.github.io/clinia/)`
 - **Login de demonstração:** `equipe@clinia.com` ou `cliente@clinia.com`, senha `clinia123`
 
 ## O que é
