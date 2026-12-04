@@ -60,8 +60,12 @@ npm run publicar   # gera a pasta docs/ com o site pronto para publicar
 ## Papel de cada integrante
 
 | Integrante | Responsabilidades |
+## Papel de cada integrante
+
+| Integrante | Responsabilidades |
 |---|---|
-| `[Nome 1]` | `[ex.: identidade da agência, Home e Catálogo, CRM e Dashboard, roteiro do pitch]` |
-| `[Nome 2]` | `[ex.: módulos de Copy e Criador, Gestor de campanhas, Auditoria, publicação]` |
+| Mauricio Lima | Identidade e posicionamento da agência (nicho, proposta de valor e pacotes); Home e Catálogo; CRM e Dashboard (métricas e análise preditiva); gravação do vídeo de demonstração |
+| Ana Carla | Módulos de Copy e Criador de mídia; Gestor de campanhas e Auditoria (regras de LGPD, ECA Digital e publicidade em saúde); publicação no GitHub Pages e README |
+| Ambos | Definição da arquitetura e do fluxo entre os módulos; testes de navegação em desktop e celular; revisão do código gerado com assistência de IA |
 
 Clínicas, pessoas, preços e resultados mostrados no site são fictícios.
